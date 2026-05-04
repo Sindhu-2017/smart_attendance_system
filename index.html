@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Attendance System</title>
+
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .background {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: url("images/clg.jpg") no-repeat center center/cover;
+            filter: brightness(60%);
+            z-index: -2;
+        }
+
+        .overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(-45deg,
+                rgba(30,60,114,0.4),
+                rgba(42,82,152,0.4),
+                rgba(106,17,203,0.4),
+                rgba(37,117,252,0.4)
+            );
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            z-index: -1;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Top-right login button */
+        .top-login {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            background: white;
+            padding: 10px 22px;
+            font-size: 18px;
+            border-radius: 8px;
+            color: #2a5298;
+            text-decoration: none;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .top-login:hover {
+            background: #2a5298;
+            color: white;
+        }
+
+        /* Center content */
+        .container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            padding: 40px 60px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.35);
+        }
+
+        .college-name {
+            font-size: 36px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .project-title {
+            font-size: 48px;
+            font-weight: 700;
+            margin: 15px 0;
+            text-shadow: 0 0 12px rgba(255,255,255,0.6);
+        }
+
+        .tagline {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="background"></div>
+    <div class="overlay"></div>
+
+    <!-- Login button -->
+    <a href="login.html" class="top-login">Login</a>
+
+    <!-- Center info -->
+    <div class="container">
+        <h1 class="college-name">KONGUNADU ARTS AND SCIENCE COLLEGE</h1>
+        <h2 class="project-title">SMART ATTENDANCE SYSTEM</h2>
+        <p class="tagline">A Next-Generation Face + QR Based Automated Attendance Platform</p>
+    </div>
+
+</body>
+</html>

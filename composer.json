@@ -1,0 +1,7 @@
+{
+  "require": {
+    "phpoffice/phpspreadsheet": "^1.28",
+    "endroid/qr-code": "^4.4",
+    "tecnickcom/tcpdf": "^6.10"
+  }
+}

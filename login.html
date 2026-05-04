@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Smart Attendance System</title>
+
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .background {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: url("images/clg.jpg") no-repeat center center/cover;
+            filter: brightness(60%);
+            z-index: -2;
+        }
+
+        .overlay {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(-45deg,
+            rgba(30,60,114,0.4),
+            rgba(42,82,152,0.4),
+            rgba(106,17,203,0.4),
+            rgba(37,117,252,0.4));
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            z-index: -1;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .login-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: white;
+            background: rgba(255,255,255,0.12);
+            padding: 40px 60px;
+            border-radius: 18px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .login-btn {
+            display: block;
+            margin: 12px auto;
+            padding: 12px 30px;
+            width: 260px;
+            background: #ffffff;
+            color: #2a5298;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: .3s;
+        }
+
+        .login-btn:hover {
+            background: #2a5298;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .back {
+            margin-top: 25px;
+            display: inline-block;
+            color: white;
+            font-size: 16px;
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="background"></div>
+    <div class="overlay"></div>
+
+    <div class="login-container">
+        <h2>Select Login Type</h2>
+
+        <a href="admin_login.php" class="login-btn">Admin Login</a>
+        <a href="faculty_login.php" class="login-btn">Faculty Login</a>
+        <a href="student_login.php" class="login-btn">Student Login</a>
+
+        <a href="index.html" class="back">Back to Home</a>
+    </div>
+
+</body>
+</html>
